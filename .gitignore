@@ -1,0 +1,15 @@
+# env & secret
+.env
+*.pem
+*.key
+
+# editor & os
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
